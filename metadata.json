@@ -1,0 +1,6 @@
+{
+  "name": "PDFly",
+  "description": "Fast, lightweight all-in-one PDF reader, editor, annotator, form filler, signer, smart scanner with offline OCR, page organizer, converter, and security toolkit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
